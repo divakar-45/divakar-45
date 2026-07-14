@@ -6,11 +6,10 @@
 * 🔐 Aspiring Cybersecurity Professional
 * 🌱 Currently learning Networking, Linux, and Cybersecurity
 * 💻 Interested in SOC Analysis, Network Security, and Ethical Hacking
-* 📚 Preparing for CompTIA Security+ after completing Networking fundamentals
 
 ## 🛠️ Skills & Technologies
 
-* Networking (OSI Model, TCP/IP, VLANs, Subnetting)
+* Networking 
 * Linux
 * Python
 * Git & GitHub
